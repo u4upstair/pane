@@ -10,6 +10,9 @@
         <item name="android:windowDrawsSystemBarBackgrounds">true</item>
     </style>
 
+    <!-- Base for the Text.* styles; AAPT2 needs the implicit parent to exist. -->
+    <style name="Text" />
+
     <style name="Text.Sub">
         <item name="android:textColor">@color/text_secondary</item>
         <item name="android:textSize">14sp</item>
