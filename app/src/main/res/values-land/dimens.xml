@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Phones in landscape: little height, so tighter. (Tablets use values-sw600dp / values-sw840dp.) -->
+<resources>
+    <dimen name="page_padding_h">16dp</dimen>
+    <dimen name="page_padding_v">8dp</dimen>
+    <dimen name="text_title">26sp</dimen>
+    <dimen name="text_chip">28sp</dimen>
+    <dimen name="text_lead">14sp</dimen>
+    <dimen name="text_hero_sub">12sp</dimen>
+    <dimen name="glyph_size">60dp</dimen>
+    <dimen name="wave_width">120dp</dimen>
+    <dimen name="tile_height">64dp</dimen>
+    <dimen name="button_height">48dp</dimen>
+</resources>

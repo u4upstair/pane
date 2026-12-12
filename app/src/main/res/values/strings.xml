@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pane</string>
+
+    <!-- Hero: "Pane" + badge, a highlighted state word, a lead line and a sentence -->
+    <string name="brand_badge">.mirror</string>
+    <string name="chip_off">off.</string>
+    <string name="chip_ready">waiting.</string>
+    <string name="chip_connecting">connecting.</string>
+    <string name="lead_off">You’re offline.</string>
+    <string name="lead_ready">Visible as “%1$s”.</string>
+    <string name="lead_connecting">Mac found.</string>
+    <string name="sub_off">Start receiving, then choose this phone in Screen Mirroring.</string>
+    <string name="sub_ready">On your Mac open Control Center, tap Screen Mirroring and pick this phone. Same Wi‑Fi for both.</string>
+    <string name="sub_connecting">Starting the mirror.</string>
+    <string name="action_start">Start receiving</string>
+    <string name="action_stop">Stop</string>
+    <string name="diagnostics_open">Open diagnostics</string>
+
+    <!-- Settings -->
+    <string name="setting_picture">Picture</string>
+    <string name="setting_sound">Sound</string>
+    <string name="quality_auto">Auto</string>
+    <string name="quality_hd">1080p</string>
+    <string name="quality_qhd">1440p</string>
+    <string name="quality_uhd">4K</string>
+    <string name="quality_auto_cap">Native</string>
+    <string name="quality_hd_cap">Full HD</string>
+    <string name="quality_qhd_cap">2K</string>
+    <string name="quality_uhd_cap">Ultra HD</string>
+    <string name="quality_summary">%1$d×%2$d · %3$d fps</string>
+    <string name="quality_limited">This phone’s video decoder can’t do the selected quality, so a lower size is used.</string>
+    <string name="quality_applies_later">Changes apply the next time your Mac connects.</string>
+    <string name="sound_pane">Pane</string>
+    <string name="sound_mac">Mac</string>
+    <string name="sound_pane_cap">This phone</string>
+    <string name="sound_mac_cap">Mac speakers</string>
+    <string name="sound_hint_pane">Sound from the Mac plays on this phone.</string>
+    <string name="sound_hint_mac">Sound stays on the Mac. Pane is not offered as a speaker.</string>
+
+    <!-- Footer / diagnostics -->
+    <string name="footer_version">Version %1$s · Open source</string>
+    <string name="diagnostics_title">Diagnostics</string>
+    <string name="diagnostics_hint">Technical log of what your Mac sends. Share it when reporting a problem.</string>
+    <string name="diagnostics_share">Share log</string>
+    <string name="diagnostics_share_prev">Last run</string>
+    <string name="diagnostics_clear">Clear</string>
+    <string name="diagnostics_share_subject">Pane log</string>
+    <string name="diagnostics_share_prev_subject">Pane log (previous run)</string>
+    <string name="back">Back</string>
+
+    <!-- Streaming overlay -->
+    <string name="overlay_info">%1$d×%2$d · %3$d fps</string>
+    <string name="overlay_disconnect">Disconnect</string>
+    <string name="overlay_reconnect">Reconnect at %1$s</string>
+    <string name="overlay_reconnect_hint">The Mac picks the new size when it reconnects. Afterwards choose “%1$s” in Screen Mirroring again.</string>
+    <string name="notice_picture_set">Picture set to %1$d×%2$d. Choose “%3$s” in Screen Mirroring to apply it.</string>
+    <string name="zoom_pill">%1$.1f×</string>
+</resources>

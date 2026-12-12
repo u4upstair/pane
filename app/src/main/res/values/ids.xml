@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Latest text wanted by a view that is mid cross-fade (see MainActivity.swapText) -->
+    <item name="swap_target" type="id" />
+</resources>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="page_padding_h">48dp</dimen>
+    <dimen name="page_padding_v">32dp</dimen>
+    <dimen name="column_gap">32dp</dimen>
+    <dimen name="text_title">44sp</dimen>
+    <dimen name="text_chip">50sp</dimen>
+    <dimen name="text_lead">18sp</dimen>
+    <dimen name="text_hero_sub">15sp</dimen>
+    <dimen name="glyph_size">132dp</dimen>
+    <dimen name="wave_width">190dp</dimen>
+    <dimen name="text_section">14sp</dimen>
+    <dimen name="text_tile_label">18sp</dimen>
+    <dimen name="text_tile_caption">12sp</dimen>
+    <dimen name="tile_height">88dp</dimen>
+    <dimen name="text_button">17sp</dimen>
+    <dimen name="button_height">62dp</dimen>
+    <dimen name="text_label">13sp</dimen>
+    <dimen name="text_meta">14sp</dimen>
+    <dimen name="text_segment">15sp</dimen>
+    <dimen name="segment_height">44dp</dimen>
+</resources>

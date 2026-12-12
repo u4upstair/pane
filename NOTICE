@@ -1,0 +1,13 @@
+Pane
+Copyright (C) the Pane contributors. Licensed under the GNU GPL v3 (see LICENSE).
+
+Third-party code
+- app/src/main/cpp/playfair/ : FairPlay key handling ported from UxPlay
+  (https://github.com/FDH2/UxPlay), GPL-3.0 (see app/src/main/cpp/playfair/LICENSE.md).
+  UxPlay in turn builds on RPiPlay and earlier open-source AirPlay work.
+- The AirPlay mirroring protocol handling follows the behaviour documented and implemented by
+  UxPlay and similar open-source receivers.
+
+Trademarks
+"AirPlay", "Mac" and "macOS" are trademarks of Apple Inc. Pane is an independent project and is not
+affiliated with or endorsed by Apple.

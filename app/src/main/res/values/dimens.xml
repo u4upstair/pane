@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Sizes scale with the screen: see values-land (phones, landscape), values-sw600dp and values-sw840dp. -->
+<resources>
+    <dimen name="page_padding_h">16dp</dimen>
+    <dimen name="page_padding_v">12dp</dimen>
+    <dimen name="column_gap">12dp</dimen>
+
+    <!-- Hero -->
+    <dimen name="text_title">34sp</dimen>
+    <dimen name="text_chip">38sp</dimen>
+    <dimen name="text_lead">15sp</dimen>
+    <dimen name="text_hero_sub">13sp</dimen>
+    <dimen name="glyph_size">104dp</dimen>
+    <dimen name="wave_width">150dp</dimen>
+
+    <!-- Controls -->
+    <dimen name="text_section">13sp</dimen>
+    <dimen name="text_tile_label">16sp</dimen>
+    <dimen name="text_tile_caption">11sp</dimen>
+    <dimen name="tile_height">76dp</dimen>
+    <dimen name="text_button">16sp</dimen>
+    <dimen name="button_height">56dp</dimen>
+
+    <!-- Streaming overlay (dark) -->
+    <dimen name="text_label">12sp</dimen>
+    <dimen name="text_meta">13sp</dimen>
+    <dimen name="text_segment">14sp</dimen>
+    <dimen name="segment_height">40dp</dimen>
+    <dimen name="overlay_panel_max_width">440dp</dimen>
+    <dimen name="overlay_margin">16dp</dimen>
+</resources>
