@@ -474,7 +474,7 @@ class MainActivity : Activity() {
             pendingQuality = null
             // The Mac sends a landscape picture, so use the long side of the phone.
             requestedOrientation = ActivityInfo.SCREEN_ORIENTATION_SENSOR_LANDSCAPE
-            setImmersive(true)
+            applyImmersive(true)
             applyBars(light = false)
             showOverlay()
         }
@@ -493,7 +493,7 @@ class MainActivity : Activity() {
             lastVideoW = 0
             lastVideoH = 0
             requestedOrientation = ActivityInfo.SCREEN_ORIENTATION_UNSPECIFIED
-            setImmersive(false)
+            applyImmersive(false)
             entrancePending = true
             ui.removeCallbacks(hideOverlay)
             overlay.visibility = View.GONE
@@ -690,7 +690,7 @@ class MainActivity : Activity() {
         frozenBitmap = null
     }
 
-    private fun setImmersive(on: Boolean) {
+    private fun applyImmersive(on: Boolean) {
         if (Build.VERSION.SDK_INT >= 30) {
             window.setDecorFitsSystemWindows(!on)
             window.insetsController?.let {
